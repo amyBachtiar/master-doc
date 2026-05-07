@@ -1,0 +1,65 @@
+# .clinerules — Master Doc Repository
+
+## Overview
+
+Documentation repository untuk FSD (Feature Specification Document) dan API Contract.
+
+---
+
+## 📁 Struktur
+
+```
+master-doc/
+├── _templates/              ← Template dokumen
+│   ├── _template-plan.md
+│   ├── _template-validation-report.md
+│   └── _template-execution-report.md
+│
+└── [module]/                ← Dokumentasi per module
+    ├── fsd/                 ← Feature Specification
+    ├── api-contract/        ← API Contract
+    ├── plans/               ← Implementation Plans
+    ├── validation-report/    ← Validation Reports
+    └── execution-reports/   ← Execution Reports
+```
+
+---
+
+## 📋 Workflow
+
+```
+Step 1 — Buat FSD dan API Contract
+         → docs/[module]/fsd/[feature].fsd.md
+         → docs/[module]/api-contract/[feature].api.md
+
+Step 2 — Validate + Plan (Plan Mode)
+         → docs/[module]/plans/plan-[feature].md
+         → docs/[module]/validation-report/validation-report-[feature].md
+
+Step 3 — Generate Document (Act Mode)
+         → Execute di master-backend submodule
+```
+
+---
+
+## Naming Convention
+
+| Dokumen | Format |
+|---------|--------|
+| FSD | `[feature].fsd.md` |
+| API Contract | `[feature].api.md` |
+| Validation Report | `validation-report-[feature].md` |
+| Implementation Plan | `plan-[feature].md` |
+| Execution Report | `execution-report-[feature]-[YYYYMMDD-HHmm].md` |
+
+Feature name: **kebab-case** (huruf kecil, pisah dengan dash)
+Module name: **kebab-case** (huruf kecil, pisah dengan dash)
+
+---
+
+## Template Reference
+
+Gunakan template di `_templates/`:
+- `_template-plan.md` — untuk plan implementasi
+- `_template-validation-report.md` — untuk report validasi
+- `_template-execution-report.md` — untuk report eksekusi
